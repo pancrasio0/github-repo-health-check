@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 from collections import Counter
 from collections.abc import Sequence
 from datetime import UTC, datetime
@@ -12,7 +13,7 @@ from repo_health.models import Repository
 
 def _escape_markdown(value: str) -> str:
     """Escape untrusted text and flatten line breaks to keep report structure intact."""
-    flattened = " ".join(value.splitlines())
+    flattened = html.escape(" ".join(value.splitlines()), quote=False)
     special = "\\`*_{}[]()#+-.!|>"
     return "".join(
         f"\\{character}" if character in special else character for character in flattened

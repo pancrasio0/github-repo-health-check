@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Leer el alcance del proyecto
+    url: https://github.com/pancrasio0/github-repo-health-check/blob/main/docs/alcance-inicial.md
+    about: Confirma que la propuesta encaja con el MVP de solo lectura.

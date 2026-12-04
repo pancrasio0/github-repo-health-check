@@ -1,0 +1,29 @@
+name: Reportar un error
+description: Informa un fallo reproducible del CLI o del informe.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: No incluyas tokens, secretos ni datos privados.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamiento esperado
+      description: ¿Qué debería ocurrir?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamiento observado
+      description: Incluye el mensaje de error y los pasos para reproducirlo.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Entorno
+      description: Sistema operativo, versión de Python y versión del proyecto.
+    validations:
+      required: true

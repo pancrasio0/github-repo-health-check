@@ -1,0 +1,26 @@
+name: Proponer una mejora
+description: Sugiere una mejora compatible con el alcance del proyecto.
+title: "mejora: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Necesidad
+      description: ¿Qué problema concreto resolvería esta mejora?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+      description: Describe el comportamiento esperado y a quién ayudaría.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Alcance
+      options:
+        - label: La propuesta mantiene el análisis público, de solo lectura y sin autenticación.
+          required: true

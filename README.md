@@ -14,7 +14,7 @@ El alcance completo y los criterios pendientes están en [docs/alcance-inicial.m
 
 ## Estado
 
-CLI, reglas de revisión, informe Markdown y manejo de errores implementados. Las pruebas usan respuestas simuladas y no requieren conexión a GitHub.
+CLI, reglas de revisión, informe Markdown y manejo de errores implementados. Las pruebas usan respuestas simuladas y no requieren conexión a GitHub. GitHub Actions ejecuta pytest y Ruff en cada push y pull request.
 
 ## Herramientas previstas
 
@@ -49,6 +49,10 @@ añade `--output informe.md`:
 
 El informe incluye la fecha de generación, un resumen por severidad y las sugerencias
 de cada repositorio. Los hallazgos son informativos y no representan una puntuación.
+
+## Contribuir
+
+Consulta [CONTRIBUTING.md](CONTRIBUTING.md) para preparar el entorno y verificar cambios.
 
 ## Principios
 

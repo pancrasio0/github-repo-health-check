@@ -52,6 +52,5 @@ Una persona puede instalar el CLI siguiendo el README, analizar los repositorios
 
 ## Pendientes para las siguientes sesiones
 
-- Automatizar pytest y ruff en GitHub Actions (Día 14).
-- Completar documentación de contribución y plantillas útiles (Día 15).
-- Revisar el MVP y preparar la versión 0.1.0 (Día 16).
+- El alcance del MVP está implementado. Las mejoras opcionales se evaluarán en issues
+  separadas, una por vez.

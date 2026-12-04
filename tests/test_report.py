@@ -32,6 +32,16 @@ def test_escapes_external_text_and_flattens_line_breaks() -> None:
     assert "\n## inyectado" not in report
 
 
+def test_escapes_html_tags_and_entities_in_external_text() -> None:
+    repo = Repository("<script>alert('x')</script> & demo", "https://github.com/x/y", False)
+
+    report = render_markdown([(repo, [])])
+
+    assert "&lt;script&gt;" in report
+    assert "&lt;/script&gt; &amp; demo" in report
+    assert "<script>" not in report
+
+
 def test_renders_empty_report_and_rejects_naive_generation_date() -> None:
     assert "Repositorios revisados: 0" in render_markdown([], generated_at=datetime.now(UTC))
     with pytest.raises(ValueError, match="zona horaria"):
